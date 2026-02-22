@@ -3,304 +3,290 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="description" content="AI Symposium companion page: links, references, team, and resources." />
-  <title>KURAM @ AI Symposium — Project Page</title>
+  <meta name="description" content="Koç University AI Symposium companion page: paper, poster, code, team, and references." />
+  <title>KURAM · Koç AI Symposium 2026</title>
 
   <style>
     :root{
-      --bg:#0b1220;
-      --card:#0f1b33;
-      --text:#e8eefc;
-      --muted:#a9b7d3;
-      --accent:#7aa2ff;
-      --accent2:#38d9a9;
-      --border:rgba(255,255,255,.08);
-      --shadow: 0 10px 30px rgba(0,0,0,.35);
-      --radius: 16px;
-      --max: 980px;
+      --bg: #fbfbfd;
+      --card: #ffffff;
+      --text: #121316;
+      --muted: #555b66;
+      --border: rgba(16, 24, 40, 0.12);
+      --accent: #1b5cff;   /* keep subtle; change if you want */
+      --max: 920px;
+      --radius: 14px;
     }
-    *{box-sizing:border-box}
-    html,body{height:100%}
+
+    *{ box-sizing:border-box; }
+    html,body{ height:100%; }
     body{
       margin:0;
-      font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji","Segoe UI Emoji";
-      background: radial-gradient(1200px 800px at 20% -10%, rgba(122,162,255,.22), transparent 55%),
-                  radial-gradient(900px 700px at 95% 10%, rgba(56,217,169,.16), transparent 50%),
-                  var(--bg);
-      color:var(--text);
-      line-height:1.55;
+      font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial;
+      color: var(--text);
+      background: var(--bg);
+      line-height: 1.55;
     }
-    a{color:inherit}
-    .wrap{max-width:var(--max); margin:0 auto; padding:28px 18px 70px}
+    a{ color: var(--accent); text-decoration: none; }
+    a:hover{ text-decoration: underline; }
+
+    .wrap{
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 28px 18px 64px;
+    }
+
     header{
-      padding:18px;
-      border:1px solid var(--border);
-      background: linear-gradient(180deg, rgba(255,255,255,.06), rgba(255,255,255,.03));
+      padding: 18px 18px 16px;
+      background: var(--card);
+      border: 1px solid var(--border);
       border-radius: var(--radius);
-      box-shadow: var(--shadow);
     }
-    .toprow{display:flex; gap:14px; flex-wrap:wrap; align-items:flex-start; justify-content:space-between}
-    .badge{
-      display:inline-flex; gap:8px; align-items:center;
-      font-size:13px; color:var(--muted);
-      padding:6px 10px; border:1px solid var(--border); border-radius:999px;
-      background: rgba(0,0,0,.18);
-      width: fit-content;
+
+    .kicker{
+      font-size: 13px;
+      color: var(--muted);
+      letter-spacing: .2px;
+      margin-bottom: 10px;
     }
-    .dot{width:8px; height:8px; border-radius:99px; background: var(--accent2); display:inline-block}
-    h1{margin:10px 0 6px; font-size:26px; line-height:1.15}
-    .subtitle{margin:0; color:var(--muted); font-size:14.5px}
-    .meta{
-      margin-top:14px;
-      display:flex; gap:10px; flex-wrap:wrap;
-      color:var(--muted); font-size:13px
+
+    h1{
+      font-size: 28px;
+      line-height: 1.18;
+      margin: 0 0 10px;
+      letter-spacing: -0.2px;
     }
-    nav{
-      margin-top:16px;
-      display:flex; flex-wrap:wrap; gap:10px;
+
+    .authors{
+      color: var(--muted);
+      font-size: 14px;
+      margin: 0 0 14px;
     }
+
+    .actions{
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 10px;
+    }
+
     .btn{
-      text-decoration:none;
-      display:inline-flex; align-items:center; justify-content:center;
-      padding:10px 12px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 10px 12px;
       border-radius: 12px;
-      border:1px solid var(--border);
-      background: rgba(255,255,255,.05);
-      transition: transform .08s ease, background .15s ease, border-color .15s ease;
-      font-weight:600;
-      font-size:14px;
+      border: 1px solid var(--border);
+      background: #fff;
+      color: var(--text);
+      font-weight: 600;
+      font-size: 14px;
+      text-decoration: none;
     }
-    .btn:hover{transform: translateY(-1px); background: rgba(255,255,255,.08); border-color: rgba(122,162,255,.35)}
+    .btn:hover{ border-color: rgba(27,92,255,.35); text-decoration:none; }
     .btn.primary{
-      background: linear-gradient(180deg, rgba(122,162,255,.22), rgba(122,162,255,.12));
-      border-color: rgba(122,162,255,.35);
-    }
-    .btn.accent{
-      background: linear-gradient(180deg, rgba(56,217,169,.18), rgba(56,217,169,.10));
-      border-color: rgba(56,217,169,.35);
+      border-color: rgba(27,92,255,.35);
+      background: rgba(27,92,255,.06);
     }
 
-    main{margin-top:18px; display:grid; gap:14px}
+    main{ margin-top: 14px; display: grid; gap: 14px; }
+
     section{
-      padding:18px;
-      border:1px solid var(--border);
-      background: rgba(255,255,255,.04);
+      background: var(--card);
+      border: 1px solid var(--border);
       border-radius: var(--radius);
-      box-shadow: 0 8px 22px rgba(0,0,0,.22);
+      padding: 18px;
     }
-    section h2{
-      margin:0 0 10px;
-      font-size:18px;
-      letter-spacing:.2px
+
+    h2{
+      font-size: 16px;
+      margin: 0 0 10px;
+      letter-spacing: .1px;
     }
-    p{margin:0 0 10px}
-    ul{margin:10px 0 0; padding-left:18px; color:var(--muted)}
-    li{margin:6px 0}
+
+    p{ margin: 0 0 10px; }
+    p:last-child{ margin-bottom: 0; }
+
+    ul{ margin: 8px 0 0; padding-left: 18px; }
+    li{ margin: 6px 0; }
+
     .grid{
-      display:grid;
+      display: grid;
       grid-template-columns: repeat(12, 1fr);
-      gap:12px;
+      gap: 12px;
     }
-    .col-6{grid-column: span 6}
-    .col-12{grid-column: span 12}
-    @media (max-width: 820px){
-      .col-6{grid-column: span 12}
-    }
-
-    .card{
-      padding:14px;
-      border-radius: 14px;
-      border:1px solid var(--border);
-      background: rgba(0,0,0,.18);
-    }
-    .team{
-      display:grid;
-      grid-template-columns: repeat(12, 1fr);
-      gap:12px;
-    }
-    .person{grid-column: span 4}
-    @media (max-width: 900px){ .person{grid-column: span 6} }
-    @media (max-width: 560px){ .person{grid-column: span 12} }
-
-    .name{font-weight:800; margin:0 0 2px}
-    .role{color:var(--muted); font-size:13px; margin:0}
-    .small{font-size:13px; color:var(--muted)}
-    .pillrow{display:flex; gap:8px; flex-wrap:wrap; margin-top:10px}
-    .pill{
-      font-size:12.5px; color:var(--muted);
-      padding:6px 10px; border:1px solid var(--border); border-radius:999px;
-      background: rgba(255,255,255,.03);
+    .col6{ grid-column: span 6; }
+    .col12{ grid-column: span 12; }
+    @media (max-width: 780px){
+      .col6{ grid-column: span 12; }
     }
 
-    .refs ol{margin:10px 0 0; padding-left:18px; color:var(--muted)}
-    .refs li{margin:10px 0}
     .mono{
       font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
       font-size: 12.5px;
-      background: rgba(0,0,0,.25);
-      border:1px solid var(--border);
+      background: #f6f7fb;
+      border: 1px solid var(--border);
       border-radius: 12px;
-      padding:12px;
-      overflow:auto;
-      color: #dfe8ff;
+      padding: 12px;
+      overflow: auto;
+      white-space: pre;
     }
 
+    .small{ color: var(--muted); font-size: 13px; }
+
     footer{
-      margin-top:16px;
-      color:var(--muted);
-      font-size:12.5px;
-      text-align:center;
-      opacity:.95;
+      margin-top: 14px;
+      color: var(--muted);
+      font-size: 12.5px;
+      text-align: center;
     }
-    .hr{height:1px; background:var(--border); margin:12px 0}
+
+    .header {
+  display: flex;
+  gap: 24px;
+  align-items: flex-start;
+}
+
+.header-main {
+  flex: 1;
+  min-width: 0;
+}
+
+.logo-stack {
+  width: 210px;              /* fixed column */
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;     /* right aligned */
+  gap: 10px;
+  padding-top: 2px;
+}
+
+.logo-stack img {
+  display: block;
+  height: auto;
+  max-width: 100%;
+}
+
+.logo-kuram { width: 150px; } /* tune these */
+.logo-koc   { width: 190px; }
+
+@media (max-width: 700px) {
+  .header { flex-direction: column; }
+  .logo-stack { align-items: flex-start; width: auto; padding-top: 12px; }
+  .logo-kuram { width: 150px; }
+  .logo-koc   { width: 190px; }
+}
   </style>
 </head>
 
 <body>
   <div class="wrap">
-    <header>
-      <div class="toprow">
-        <div>
-          <div class="badge"><span class="dot"></span> Koç University — AI Symposium</div>
-          <h1>Project Title Goes Here</h1>
-          <p class="subtitle">
-            One-line description: what you did, why it matters, and the main result.
-          </p>
-          <div class="meta">
-            <span>Lab/Group: <strong>KURAM</strong></span>
-            <span>•</span>
-            <span>Year: <strong>2026</strong></span>
-            <span>•</span>
-            <span>Contact: <strong>your-email@ku.edu.tr</strong></span>
-          </div>
-        </div>
 
-        <!-- Optional: Put a small QR again on the page (image file in repo) -->
-        <!-- <img src="qr.png" alt="QR code" style="width:120px; height:120px; border-radius:14px; border:1px solid var(--border); background: rgba(0,0,0,.18); padding:8px;"> -->
-      </div>
 
-      <nav aria-label="Quick links">
-        <a class="btn primary" href="YOUR_PAPER_PDF_LINK" target="_blank" rel="noreferrer">📄 Paper / PDF</a>
-        <a class="btn accent" href="YOUR_CODE_REPO_LINK" target="_blank" rel="noreferrer">💻 Code</a>
-        <a class="btn" href="https://kuram.yourdomain.com" target="_blank" rel="noreferrer">🌐 KURAM Website</a>
-        <a class="btn" href="#references">📚 References</a>
-        <a class="btn" href="#team">👥 Team</a>
-      </nav>
-    </header>
+<header class="header">
+  <div class="header-main">
+    <div class="kicker">Koç University · AI Symposium 2026</div>
+    <h1>LLM-Based Classification of Open-Ended Autobiographical Memories</h1>
+
+    <p class="authors">
+      <strong>Mert Kemal Küreci</strong>, <strong>Büşra Özkara</strong>, <strong>Duru İmamoğlu</strong><br>, <strong>Sami Gülgöz</strong><br>
+      <span class="small">KURAM Lab · Koç University</span>
+    </p>
+
+    <div class="actions">
+      <a class="btn primary" href="YOUR_PAPER_LINK">Paper (PDF)</a>
+      <a class="btn" href="YOUR_POSTER_LINK">Poster</a>
+      <a class="btn" href="YOUR_CODE_LINK">Code</a>
+    </div>
+  </div>
+
+  <div class="logo-stack">
+    <img class="logo-kuram" src="assets/kuram.png" alt="KURAM Lab Logo">
+    <img class="logo-koc"   src="assets/koc.png"   alt="Koç University Logo">
+  </div>
+</header>
 
     <main>
       <section id="abstract">
         <h2>Abstract</h2>
         <p>
-          Replace this with a short abstract (4–7 sentences). Keep it easy to read on a phone.
-          Mention the problem, your approach, the data, and the key findings.
+          Open-ended survey responses provide rich insights into autobiographical memory (ABM) and other social science narratives while introducing major challenges for structured quantitative analysis. In this article, our experiments investigate the impact of prompt design, including context richness, tree structure, and model architecture (Gemini, Llama, ChatGPT), on classification accuracy and cost efficiency on open-ended autobiographical data. The framework is tested on a large-scale nationwide survey conducted in Türkiye, comprising over 25,000 responses from 3,148 participants reporting the most significant societal events between 2010 and 2025. A randomly selected subset of 300 responses was manually annotated to establish a ground-truth benchmark. Results indicated that the hierarchical framework achieved its peak accuracy of  82.62% using Gemini 2.5 Pro with English prompts and no category descriptions in comparison to the flat classification approach with 82.95% accuracy with no description.With respect to accuracy, the hierarchical model did not exhibit a clear advantage over the flat model, as both approaches achieved comparable performance. In addition, the findings highlighted an alignment with previous literature; giving more information about the events in the prompt did not necessarily improve accuracy. Notably, the inclusion of category and event descriptions reduced accuracy in tree-structured prompts, while flat models remained largely unaffected to the context length and detail. These findings show that LLM (Large Language Model) performance is highly responsive to linguistic structure and accuracy does not always correlate with increased prompt detail. Our results suggest that flat zero-shot prompting may meaningfully decrease manual coding workload while achieving comparable accuracy. 
         </p>
-        <div class="pillrow">
-          <span class="pill">Zero-shot classification</span>
-          <span class="pill">Survey / ABM data</span>
-          <span class="pill">Evaluation + benchmarks</span>
-          <span class="pill">LLM prompting</span>
-        </div>
+      </section>
+      <section id="introduction">
+        <h2>Introduction</h2>
+        <p>
+          Open-ended survey responses provide rich insights into autobiographical memory (ABM) and other social science narratives while introducing major challenges for structured quantitative analysis. In this article, our experiments investigate the impact of prompt design, including context richness, tree structure, and model architecture (Gemini, Llama, ChatGPT), on classification accuracy and cost efficiency on open-ended autobiographical data. The framework is tested on a large-scale nationwide survey conducted in Türkiye, comprising over 25,000 responses from 3,148 participants reporting the most significant societal events between 2010 and 2025. A randomly selected subset of 300 responses was manually annotated to establish a ground-truth benchmark. Results indicated that the hierarchical framework achieved its peak accuracy of  82.62% using Gemini 2.5 Pro with English prompts and no category descriptions in comparison to the flat classification approach with 82.95% accuracy with no description.With respect to accuracy, the hierarchical model did not exhibit a clear advantage over the flat model, as both approaches achieved comparable performance. In addition, the findings highlighted an alignment with previous literature; giving more information about the events in the prompt did not necessarily improve accuracy. Notably, the inclusion of category and event descriptions reduced accuracy in tree-structured prompts, while flat models remained largely unaffected to the context length and detail. These findings show that LLM (Large Language Model) performance is highly responsive to linguistic structure and accuracy does not always correlate with increased prompt detail. Our results suggest that flat zero-shot prompting may meaningfully decrease manual coding workload while achieving comparable accuracy. 
+        </p>
+      </section>
+      <section id="methodology">
+        <h2>Methodology</h2>
+        <p>
+          Open-ended survey responses provide rich insights into autobiographical memory (ABM) and other social science narratives while introducing major challenges for structured quantitative analysis. In this article, our experiments investigate the impact of prompt design, including context richness, tree structure, and model architecture (Gemini, Llama, ChatGPT), on classification accuracy and cost efficiency on open-ended autobiographical data. The framework is tested on a large-scale nationwide survey conducted in Türkiye, comprising over 25,000 responses from 3,148 participants reporting the most significant societal events between 2010 and 2025. A randomly selected subset of 300 responses was manually annotated to establish a ground-truth benchmark. Results indicated that the hierarchical framework achieved its peak accuracy of  82.62% using Gemini 2.5 Pro with English prompts and no category descriptions in comparison to the flat classification approach with 82.95% accuracy with no description.With respect to accuracy, the hierarchical model did not exhibit a clear advantage over the flat model, as both approaches achieved comparable performance. In addition, the findings highlighted an alignment with previous literature; giving more information about the events in the prompt did not necessarily improve accuracy. Notably, the inclusion of category and event descriptions reduced accuracy in tree-structured prompts, while flat models remained largely unaffected to the context length and detail. These findings show that LLM (Large Language Model) performance is highly responsive to linguistic structure and accuracy does not always correlate with increased prompt detail. Our results suggest that flat zero-shot prompting may meaningfully decrease manual coding workload while achieving comparable accuracy. 
+        </p>
       </section>
 
-      <section>
-        <div class="grid">
-          <div class="col-6">
-            <h2>Key Links</h2>
-            <div class="card">
-              <ul>
-                <li><a href="YOUR_PAPER_PDF_LINK" target="_blank" rel="noreferrer">Paper / Extended Abstract (PDF)</a></li>
-                <li><a href="YOUR_POSTER_PDF_LINK" target="_blank" rel="noreferrer">Poster (PDF)</a></li>
-                <li><a href="YOUR_CODE_REPO_LINK" target="_blank" rel="noreferrer">Code Repository</a></li>
-                <li><a href="YOUR_DATA_LINK" target="_blank" rel="noreferrer">Data / Anonymized Samples (if public)</a></li>
-                <li><a href="YOUR_SLIDES_LINK" target="_blank" rel="noreferrer">Slides (if any)</a></li>
-              </ul>
-            </div>
-          </div>
-
-          <div class="col-6">
-            <h2>How to Cite</h2>
-            <p class="small">Add a short citation text and optionally BibTeX for quick copy-paste.</p>
-            <div class="mono" aria-label="BibTeX citation">
-@misc{kuram2026aisymposium,
-  title   = {Project Title Goes Here},
-  author  = {Author One and Author Two and ...},
-  year    = {2026},
-  note    = {Koç University AI Symposium},
-  url     = {https://YOUR_ORG.github.io}
-}
-            </div>
-          </div>
-        </div>
+      <section id="Results">
+        <h2>Results</h2>
+        <ul>
+          <li>Contribution #1 in one sentence.</li>
+          <li>Contribution #2 in one sentence.</li>
+          <li>Contribution #3 in one sentence.</li>
+        </ul>
       </section>
 
       <section id="team">
         <h2>Team</h2>
-        <p class="small">Add names, roles, and optionally affiliations. Keep it lightweight.</p>
-
-        <div class="team">
-          <div class="card person">
-            <p class="name">Mert Kemal Küreci</p>
-            <p class="role">Computer Engineering • Koç University</p>
-            <div class="pillrow">
-              <span class="pill">Pipeline</span><span class="pill">Evaluation</span>
-            </div>
+        <div class="grid">
+          <div class="col6">
+            <ul>
+              <li><strong>Mert Kemal Küreci</strong></li>
+              <li><strong>Büşra Özkara</strong></li>
+              <li><strong>Duru İmamoğlu</strong></li>
+              <li><strong>Sami Gülgöz</strong></li>
+            </ul>
           </div>
-
-          <div class="card person">
-            <p class="name">Name Surname</p>
-            <p class="role">Role • Affiliation</p>
-            <div class="pillrow">
-              <span class="pill">Prompting</span><span class="pill">Analysis</span>
-            </div>
-          </div>
-
-          <div class="card person">
-            <p class="name">Name Surname</p>
-            <p class="role">Role • Affiliation</p>
-            <div class="pillrow">
-              <span class="pill">Data</span><span class="pill">Writing</span>
-            </div>
+          <div class="col6">
+            <p class="small">
+              Koç University Reseach in Autobiographical Memory Lab
+            </p>
           </div>
         </div>
-
-        <div class="hr"></div>
-        <p class="small">
-          Advisor(s): <strong>Advisor Name</strong> • KURAM Lab
-        </p>
       </section>
 
-      <section id="references" class="refs">
-        <h2>References</h2>
-        <p class="small">Keep this list focused (top 8–20). Link to PDFs when possible.</p>
-
-        <ol>
-          <li>
-            Author, A. A., & Author, B. B. (Year). <em>Title of the paper</em>. Venue.
-            <a href="https://example.com" target="_blank" rel="noreferrer">Link</a>
-          </li>
-          <li>
-            Devlin, J., Chang, M.-W., Lee, K., & Toutanova, K. (2019). <em>BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding</em>. NAACL.
-          </li>
-          <li>
-            Brown, T. B., et al. (2020). <em>Language Models are Few-Shot Learners</em>. NeurIPS.
-          </li>
+      <section id="references">
+        <h2>References (selected)</h2>
+        <p class="small">Include 8–20 core references. Link when appropriate.</p>
+        <ol class="small">
+          <li>Author. (Year). <em>Title</em>. Venue. <a href="https://example.com" target="_blank" rel="noreferrer">Link</a></li>
+          <li>Devlin, J., Chang, M.-W., Lee, K., & Toutanova, K. (2019). <em>BERT</em>. NAACL.</li>
+          <li>Brown, T. B., et al. (2020). <em>Language Models are Few-Shot Learners</em>. NeurIPS.</li>
         </ol>
       </section>
 
-      <section id="notes">
-        <h2>Notes / Acknowledgements</h2>
-        <ul>
-          <li>Funding / institutional support (if any).</li>
-          <li>Ethics / data handling note (if relevant).</li>
-          <li>Short disclaimer if the data is restricted.</li>
-        </ul>
+      <section id="cite">
+        <h2>How to cite</h2>
+        <p class="small">Add a plain-text citation and BibTeX. Consider also hosting a full <code>refs.bib</code> file.</p>
+        <div class="mono">@misc{kuram_aisymp_2026,
+  title  = {YOUR PROJECT TITLE},
+  author = {Author 1 and Author 2 and Author 3},
+  year   = {2026},
+  note   = {Koç University AI Symposium},
+  url    = {https://kuram-lab.github.io/ku-ai-symposium/}
+}</div>
+      </section>
+
+      <section id="contact">
+        <h2>Contact</h2>
+        <p class="small">
+          Email: <a href="mailto:kuram@ku.edu.tr">kuram@ku.edu.tr</a><br/>
+          GitHub: <a href="https://github.com/kuram-lab" target="_blank" rel="noreferrer">kuram-lab</a>
+        </p>
       </section>
     </main>
 
     <footer>
-      © 2026 KURAM • Built with GitHub Pages •
-      <a href="#abstract">Back to top</a>
+      Last updated: 2026-02-22 · Hosted on GitHub Pages
     </footer>
   </div>
 </body>
