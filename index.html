@@ -3,79 +3,99 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="description" content="Koç University AI Symposium companion page: paper, poster, code, team, and references." />
+  <meta
+    name="description"
+    content="LLM-Based Zero-Shot Classification of Open-Ended Autobiographical Memories — Koç University AI Symposium 2026."
+  />
   <title>KURAM · Koç AI Symposium 2026</title>
-
   <style>
-    :root{
-      --bg: #fbfbfd;
+    :root {
+      --bg: #fbf9f9;
       --card: #ffffff;
-      --text: #121316;
-      --muted: #555b66;
-      --border: rgba(16, 24, 40, 0.12);
-      --accent: #1b5cff;   /* keep subtle; change if you want */
-      --max: 920px;
-      --radius: 14px;
+      --text: #191919;
+      --muted: #575757;
+      --border: #e8e0e1;
+      --accent: #c10b25;
+      --accent-soft: #f7e9ec;
+      --max: 980px;
+      --radius: 16px;
     }
 
-    *{ box-sizing:border-box; }
-    html,body{ height:100%; }
-    body{
-      margin:0;
-      font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial;
+    * { box-sizing: border-box; }
+    html, body { margin: 0; }
+    body {
+      font-family: "Avenir Next", "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif;
       color: var(--text);
-      background: var(--bg);
-      line-height: 1.55;
+      background:
+        radial-gradient(circle at top right, #f8dfe4 0%, transparent 40%),
+        linear-gradient(180deg, #fdfafb 0%, #fbf9f9 100%);
+      line-height: 1.6;
+      -webkit-text-size-adjust: 100%;
     }
-    a{ color: var(--accent); text-decoration: none; }
-    a:hover{ text-decoration: underline; }
 
-    .wrap{
+    .wrap {
       max-width: var(--max);
       margin: 0 auto;
-      padding: 28px 18px 64px;
+      padding: 26px 18px 56px;
     }
 
-    header{
-      padding: 18px 18px 16px;
+    .card {
       background: var(--card);
       border: 1px solid var(--border);
       border-radius: var(--radius);
+      padding: 18px;
     }
 
-    .kicker{
+    .hero {
+      border-top: 3px solid var(--accent);
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 16px;
+      align-items: start;
+    }
+
+    .kicker {
+      margin: 0 0 8px;
       font-size: 13px;
       color: var(--muted);
-      letter-spacing: .2px;
-      margin-bottom: 10px;
+      letter-spacing: 0.2px;
     }
 
-    h1{
-      font-size: 28px;
-      line-height: 1.18;
+    h1 {
       margin: 0 0 10px;
-      letter-spacing: -0.2px;
+      font-size: clamp(27px, 4.2vw, 42px);
+      line-height: 1.1;
+      letter-spacing: -0.3px;
     }
 
-    .authors{
+    .authors {
+      margin: 0;
       color: var(--muted);
-      font-size: 14px;
-      margin: 0 0 14px;
+      font-size: 15px;
     }
 
-    .actions{
+    .logo-stack {
+      display: grid;
+      gap: 8px;
+      justify-items: end;
+    }
+
+    .logo-kuram { width: 128px; height: auto; }
+    .logo-koc { width: 150px; height: auto; }
+
+    .actions {
       display: flex;
       flex-wrap: wrap;
       gap: 10px;
-      margin-top: 10px;
+      margin-top: 14px;
     }
 
-    .btn{
+    .btn {
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      padding: 10px 12px;
-      border-radius: 12px;
+      padding: 9px 12px;
+      border-radius: 11px;
       border: 1px solid var(--border);
       background: #fff;
       color: var(--text);
@@ -83,210 +103,340 @@
       font-size: 14px;
       text-decoration: none;
     }
-    .btn:hover{ border-color: rgba(27,92,255,.35); text-decoration:none; }
-    .btn.primary{
-      border-color: rgba(27,92,255,.35);
-      background: rgba(27,92,255,.06);
+
+    .btn.primary {
+      border-color: #ebc5cc;
+      background: var(--accent-soft);
+      color: #75111f;
     }
 
-    main{ margin-top: 14px; display: grid; gap: 14px; }
+    main {
+      margin-top: 14px;
+      display: grid;
+      gap: 12px;
+    }
 
-    section{
+    section {
       background: var(--card);
       border: 1px solid var(--border);
       border-radius: var(--radius);
       padding: 18px;
     }
 
-    h2{
-      font-size: 16px;
+    h2 {
       margin: 0 0 10px;
-      letter-spacing: .1px;
+      font-size: 18px;
+      letter-spacing: 0.1px;
     }
 
-    p{ margin: 0 0 10px; }
-    p:last-child{ margin-bottom: 0; }
-
-    ul{ margin: 8px 0 0; padding-left: 18px; }
-    li{ margin: 6px 0; }
-
-    .grid{
-      display: grid;
-      grid-template-columns: repeat(12, 1fr);
-      gap: 12px;
-    }
-    .col6{ grid-column: span 6; }
-    .col12{ grid-column: span 12; }
-    @media (max-width: 780px){
-      .col6{ grid-column: span 12; }
+    p {
+      margin: 0 0 10px;
     }
 
-    .mono{
-      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
-      font-size: 12.5px;
-      background: #f6f7fb;
+    p:last-child {
+      margin-bottom: 0;
+    }
+
+    ul {
+      margin: 0;
+      padding-left: 20px;
+    }
+
+    li { margin: 7px 0; }
+
+    .results-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 14px;
+      min-width: 760px;
+    }
+
+    .results-wrap {
+      margin-top: 12px;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
       border: 1px solid var(--border);
       border-radius: 12px;
-      padding: 12px;
-      overflow: auto;
-      white-space: pre;
+      background: #fff;
     }
 
-    .small{ color: var(--muted); font-size: 13px; }
+    .results-table th,
+    .results-table td {
+      border: 1px solid var(--border);
+      padding: 8px;
+      text-align: left;
+      vertical-align: top;
+    }
 
-    footer{
-      margin-top: 14px;
+    .results-table th {
+      background: #faf5f6;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    .muted {
+      margin-top: 10px;
       color: var(--muted);
-      font-size: 12.5px;
-      text-align: center;
+      font-size: 13px;
     }
 
-    .header {
-  display: flex;
-  gap: 24px;
-  align-items: flex-start;
-}
+    .team-grid {
+      margin-top: 10px;
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 12px;
+    }
 
-.header-main {
-  flex: 1;
-  min-width: 0;
-}
+    .member {
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      overflow: hidden;
+      background: #fff;
+    }
 
-.logo-stack {
-  width: 210px;              /* fixed column */
-  display: flex;
-  flex-direction: column;
-  align-items: flex-end;     /* right aligned */
-  gap: 10px;
-  padding-top: 2px;
-}
+    .member img {
+      width: 100%;
+      aspect-ratio: 1 / 1;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+    }
 
-.logo-stack img {
-  display: block;
-  height: auto;
-  max-width: 100%;
-}
+    .member-body {
+      padding: 9px 10px;
+    }
 
-.logo-kuram { width: 150px; } /* tune these */
-.logo-koc   { width: 190px; }
+    .member-name {
+      margin: 0;
+      font-size: 14px;
+      font-weight: 700;
+    }
 
-@media (max-width: 700px) {
-  .header { flex-direction: column; }
-  .logo-stack { align-items: flex-start; width: auto; padding-top: 12px; }
-  .logo-kuram { width: 150px; }
-  .logo-koc   { width: 190px; }
-}
+    .member-role {
+      margin: 2px 0 0;
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    .member-links {
+      margin-top: 8px;
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .member-links a {
+      font-size: 12px;
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .member-links a:hover {
+      text-decoration: underline;
+    }
+
+    footer {
+      margin-top: 14px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    @media (max-width: 760px) {
+      .hero { grid-template-columns: 1fr; }
+      .wrap { padding: 18px 14px 42px; }
+      .card, section { padding: 16px; }
+      .logo-stack {
+        justify-items: start;
+        grid-template-columns: auto auto;
+        align-items: center;
+        column-gap: 14px;
+      }
+      .logo-kuram { width: 116px; }
+      .logo-koc { width: 138px; }
+      .results-table { font-size: 13px; }
+      .team-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+
+    @media (max-width: 560px) {
+      h1 { font-size: 30px; }
+      .authors { font-size: 14px; }
+      .logo-stack { grid-template-columns: 1fr; row-gap: 10px; }
+      .actions { width: 100%; }
+      .btn { width: 100%; }
+      .team-grid { grid-template-columns: 1fr; }
+    }
   </style>
 </head>
-
 <body>
   <div class="wrap">
-
-
-<header class="header">
-  <div class="header-main">
-    <div class="kicker">Koç University · AI Symposium 2026</div>
-    <h1>LLM-Based Classification of Open-Ended Autobiographical Memories</h1>
-
-    <p class="authors">
-      <strong>Mert Kemal Küreci</strong>, <strong>Büşra Özkara</strong>, <strong>Duru İmamoğlu</strong><br>, <strong>Sami Gülgöz</strong><br>
-      <span class="small">KURAM Lab · Koç University</span>
-    </p>
-
-    <div class="actions">
-      <a class="btn primary" href="YOUR_PAPER_LINK">Paper (PDF)</a>
-      <a class="btn" href="YOUR_POSTER_LINK">Poster</a>
-      <a class="btn" href="YOUR_CODE_LINK">Code</a>
-    </div>
-  </div>
-
-  <div class="logo-stack">
-    <img class="logo-kuram" src="assets/kuram.png" alt="KURAM Lab Logo">
-    <img class="logo-koc"   src="assets/koc.png"   alt="Koç University Logo">
-  </div>
-</header>
+    <header class="card hero">
+      <div>
+        <p class="kicker">Koç University · AI Symposium 2026</p>
+        <h1>LLM-Based Zero-Shot Classification of Open-Ended Autobiographical Memories</h1>
+        <p class="authors">
+          Mert Kemal Küreci, Büşra Özkara, Duru İmamoğlu, Sami Gülgöz
+        </p>
+        <div class="actions">
+          <a class="btn primary" href="posterFinal.pdf">Poster (PDF)</a>
+        </div>
+      </div>
+      <div class="logo-stack">
+        <img class="logo-kuram" src="assets/kuram.png" alt="KURAM Lab Logo" />
+        <img class="logo-koc" src="assets/koc.png" alt="Koç University Logo" />
+      </div>
+    </header>
 
     <main>
       <section id="abstract">
         <h2>Abstract</h2>
-        <p>
-          Open-ended survey responses provide rich insights into autobiographical memory (ABM) and other social science narratives while introducing major challenges for structured quantitative analysis. In this article, our experiments investigate the impact of prompt design, including context richness, tree structure, and model architecture (Gemini, Llama, ChatGPT), on classification accuracy and cost efficiency on open-ended autobiographical data. The framework is tested on a large-scale nationwide survey conducted in Türkiye, comprising over 25,000 responses from 3,148 participants reporting the most significant societal events between 2010 and 2025. A randomly selected subset of 300 responses was manually annotated to establish a ground-truth benchmark. Results indicated that the hierarchical framework achieved its peak accuracy of  82.62% using Gemini 2.5 Pro with English prompts and no category descriptions in comparison to the flat classification approach with 82.95% accuracy with no description.With respect to accuracy, the hierarchical model did not exhibit a clear advantage over the flat model, as both approaches achieved comparable performance. In addition, the findings highlighted an alignment with previous literature; giving more information about the events in the prompt did not necessarily improve accuracy. Notably, the inclusion of category and event descriptions reduced accuracy in tree-structured prompts, while flat models remained largely unaffected to the context length and detail. These findings show that LLM (Large Language Model) performance is highly responsive to linguistic structure and accuracy does not always correlate with increased prompt detail. Our results suggest that flat zero-shot prompting may meaningfully decrease manual coding workload while achieving comparable accuracy. 
-        </p>
-      </section>
-      <section id="introduction">
-        <h2>Introduction</h2>
-        <p>
-          Open-ended survey responses provide rich insights into autobiographical memory (ABM) and other social science narratives while introducing major challenges for structured quantitative analysis. In this article, our experiments investigate the impact of prompt design, including context richness, tree structure, and model architecture (Gemini, Llama, ChatGPT), on classification accuracy and cost efficiency on open-ended autobiographical data. The framework is tested on a large-scale nationwide survey conducted in Türkiye, comprising over 25,000 responses from 3,148 participants reporting the most significant societal events between 2010 and 2025. A randomly selected subset of 300 responses was manually annotated to establish a ground-truth benchmark. Results indicated that the hierarchical framework achieved its peak accuracy of  82.62% using Gemini 2.5 Pro with English prompts and no category descriptions in comparison to the flat classification approach with 82.95% accuracy with no description.With respect to accuracy, the hierarchical model did not exhibit a clear advantage over the flat model, as both approaches achieved comparable performance. In addition, the findings highlighted an alignment with previous literature; giving more information about the events in the prompt did not necessarily improve accuracy. Notably, the inclusion of category and event descriptions reduced accuracy in tree-structured prompts, while flat models remained largely unaffected to the context length and detail. These findings show that LLM (Large Language Model) performance is highly responsive to linguistic structure and accuracy does not always correlate with increased prompt detail. Our results suggest that flat zero-shot prompting may meaningfully decrease manual coding workload while achieving comparable accuracy. 
-        </p>
-      </section>
-      <section id="methodology">
-        <h2>Methodology</h2>
-        <p>
-          Open-ended survey responses provide rich insights into autobiographical memory (ABM) and other social science narratives while introducing major challenges for structured quantitative analysis. In this article, our experiments investigate the impact of prompt design, including context richness, tree structure, and model architecture (Gemini, Llama, ChatGPT), on classification accuracy and cost efficiency on open-ended autobiographical data. The framework is tested on a large-scale nationwide survey conducted in Türkiye, comprising over 25,000 responses from 3,148 participants reporting the most significant societal events between 2010 and 2025. A randomly selected subset of 300 responses was manually annotated to establish a ground-truth benchmark. Results indicated that the hierarchical framework achieved its peak accuracy of  82.62% using Gemini 2.5 Pro with English prompts and no category descriptions in comparison to the flat classification approach with 82.95% accuracy with no description.With respect to accuracy, the hierarchical model did not exhibit a clear advantage over the flat model, as both approaches achieved comparable performance. In addition, the findings highlighted an alignment with previous literature; giving more information about the events in the prompt did not necessarily improve accuracy. Notably, the inclusion of category and event descriptions reduced accuracy in tree-structured prompts, while flat models remained largely unaffected to the context length and detail. These findings show that LLM (Large Language Model) performance is highly responsive to linguistic structure and accuracy does not always correlate with increased prompt detail. Our results suggest that flat zero-shot prompting may meaningfully decrease manual coding workload while achieving comparable accuracy. 
-        </p>
+        <p>Open-ended survey responses provide rich insights into autobiographical memory (ABM) and broader social science domains; however, their unstructured, varied, and context-dependent nature complicates systematic quantitative analysis for human annotators. In this study, we investigate the potential uses of prompt design on open-ended autobiographical data, including context richness, tree structure (flat vs tree), and model architecture (Gemini, Llama, ChatGPT), on classification accuracy and cost efficiency.</p>
+        <p>We test the framework on a large-scale nationwide survey conducted in Türkiye, comprising over <strong>25,000 responses from 3,148 participants</strong> reporting the most significant societal events between 2010 and 2025 from <strong>108 event labels</strong>. A randomly selected subset of <strong>300 responses</strong> was manually annotated to establish a ground-truth benchmark.</p>
+        <p>Results indicated that the hierarchical framework reached its peak accuracy of <strong>82.62%</strong> using Gemini 2.5 Pro with English prompts and no category descriptions, compared with the flat classification approach (<strong>82.95%</strong>, no descriptions). In terms of accuracy, the hierarchical model did not show a clear advantage over the flat model. More information about the events in the prompt did not improve accuracy. The inclusion of category and event descriptions reduced accuracy in tree-structured prompts, while flat models remained unaffected. Our results suggest that flat zero-shot prompting may meaningfully decrease manual coding workload while achieving comparable accuracy.</p>
       </section>
 
-      <section id="Results">
+      <section id="introduction">
+        <h2>Introduction</h2>
+        <p>Autobiographical memory (ABM) refers to memory for personally experienced events and personal knowledge, integrating episodic and semantic components and supporting emotion regulation, self-identity, and future-oriented cognition (Conway &amp; Pleydell-Pearce, 2000). A central challenge lies in transforming open-ended narrative responses into quantitative representations suitable for statistical analysis. Different individuals may frame the same event in distinct or ideologically framed ways, for example, referring to it as the “15 July Coup Attempt” versus the “FETÖ incident.”</p>
+        <p>Models such as BERT, DistilBERT, and ALBERT show strong performance in text classification but typically require large labeled datasets and model fine-tuning. In this study, we compared a hierarchical, zero-shot, LLM-based classification approach with flat classification methods for open-ended autobiographical memory narratives.</p>
+      </section>
+
+      <section id="methods">
+        <h2>Methods</h2>
+        <p>The method combines and compares: I) a structured decision tree architecture vs flat tree structure, II) LLMs based decision making, III) a zero-shot prompt engineering strategy that guides classification through explicit task instructions, context, and category description without relying on labeled examples or model fine-tuning.</p>
+        <p>Participants were recruited through social media channels and voluntarily accessed the survey through a shared link. Participants were instructed to list <em>“ten public events they considered to be the most significant events that had occurred within the past 15 years”</em>. Event labels (N = 108) were constructed using archival and journalistic summaries of major societal events in Türkiye and refined according to annotation principles emphasizing neutrality, clarity, and temporal specificity.</p>
+        <p>A flat prompting approach evaluates all events within a single prompt by listing event list to match survey response, whereas a hierarchical decision-tree framework guided the model through sequential classification decisions that progressively narrowed event categories by listing next subcategories.</p>
+      </section>
+
+      <section id="results">
         <h2>Results</h2>
-        <ul>
-          <li>Contribution #1 in one sentence.</li>
-          <li>Contribution #2 in one sentence.</li>
-          <li>Contribution #3 in one sentence.</li>
-        </ul>
+        <p>To evaluate the statistical significance of performance variations across all experimental conditions, a two-proportion z-test was employed. In general, Gemini 2.5 Pro and Gemini 2.5 Flash were the top performers, except in configurations where descriptions were included. No significant difference was observed between Gemini 2.5 Pro and Gemini 2.5 Flash, except in the Tree + Description configuration. ChatGPT-4o mini also showed compatible results. Across all experiments, the Tree with description approach consistently performed worse than the Tree without description approach. This difference was particularly significant in Gemini 2.5 Pro (p &lt; .01).</p>
+
+        <div class="results-wrap">
+        <table class="results-table">
+          <thead>
+            <tr>
+              <th>Setting</th>
+              <th>Gemini 2.5 Pro</th>
+              <th>Gemini 2.5 Flash</th>
+              <th>LLaMA 3.3 70B</th>
+              <th>LLaMA-4 Scout 17B</th>
+              <th>GPT-5 Mini</th>
+              <th>GPT-4o</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Tree + Description</td>
+              <td>51.15%</td>
+              <td>59.67%</td>
+              <td>52.13%</td>
+              <td>39.67%</td>
+              <td><strong>72.13%</strong></td>
+              <td>44.92%</td>
+            </tr>
+            <tr>
+              <td>Tree − Description</td>
+              <td><strong>82.62%</strong></td>
+              <td>79.34%</td>
+              <td>59.67%</td>
+              <td>48.85%</td>
+              <td>79.02%</td>
+              <td>66.89%</td>
+            </tr>
+            <tr>
+              <td>Flat + Description</td>
+              <td><strong>82.95%</strong></td>
+              <td>80.00%</td>
+              <td>62.95%</td>
+              <td>51.15%</td>
+              <td>79.34%</td>
+              <td>45.57%</td>
+            </tr>
+            <tr>
+              <td>Flat − Description</td>
+              <td><strong>81.31%</strong></td>
+              <td>80.00%</td>
+              <td>65.57%</td>
+              <td>52.46%</td>
+              <td><strong>81.31%</strong></td>
+              <td>77.70%</td>
+            </tr>
+          </tbody>
+        </table>
+        </div>
+      </section>
+
+      <section id="conclusion">
+        <h2>Conclusion</h2>
+        <p>In this study, we present findings that both align with and extend current understanding of LLM behavior in complex classification tasks, while introducing a scalable research tool for social science applications. While detailed label descriptions serve as essential anchors for human annotators, they may paradoxically introduce semantic confusion for LLMs, causing performance drops. Contrary to prior literature, tree-structured label frameworks did not significantly improve accuracy in our experiments.</p>
+        <p>Less expensive LLMs, such as Gemini 2.5 Flash, can achieve high performance with low-cost prompts and carefully designed prompting. This methodology offers a scalable, cost-efficient alternative to manual annotation, allowing researchers to save time while maintaining classification performance.</p>
+      </section>
+
+      <section id="future-work">
+        <h2>Future Work</h2>
+        <p>Systematically evaluate and compare the impact of few-shot prompting and prompt length. Determine the optimal balance between context richness and classification robustness. Investigate how cross-linguistic differences affect accuracy. Further automate the labeling process.</p>
+        
       </section>
 
       <section id="team">
         <h2>Team</h2>
-        <div class="grid">
-          <div class="col6">
-            <ul>
-              <li><strong>Mert Kemal Küreci</strong></li>
-              <li><strong>Büşra Özkara</strong></li>
-              <li><strong>Duru İmamoğlu</strong></li>
-              <li><strong>Sami Gülgöz</strong></li>
-            </ul>
-          </div>
-          <div class="col6">
-            <p class="small">
-              Koç University Reseach in Autobiographical Memory Lab
-            </p>
-          </div>
+        <p>KURAM Lab · Koç University</p>
+        <div class="team-grid">
+          <article class="member">
+            <img src="assets/mkk.png" alt="Team photo for Mert Kemal Küreci" loading="lazy" decoding="async" />
+            <div class="member-body">
+              <p class="member-name">Mert Kemal Küreci</p>
+              <div class="member-links">
+                <a href="https://www.linkedin.com/in/mertkkureci/">LinkedIn</a>
+                <a href="mailto:mkureci24@ku.edu.tr">Mail</a>
+              </div>
+            </div>
+          </article>
+          <article class="member">
+            <img src="assets/büşbüş.png" alt="Team photo for Büşra Özkara" loading="lazy" decoding="async" />
+            <div class="member-body">
+              <p class="member-name">Büşra Özkara</p>
+              <div class="member-links">
+                <a href="https://www.linkedin.com/in/busra-ozkara/">LinkedIn</a>
+                <a href="mailto:bozkara23@ku.edu.tr">Mail</a>
+              </div>
+            </div>
+          </article>
+          <article class="member">
+            <img src="assets/team-temp-3.jpeg" alt="Team photo for Duru İmamoğlu" loading="lazy" decoding="async" />
+            <div class="member-body">
+              <p class="member-name">Duru İmamoğlu</p>
+              <div class="member-links">
+                <a href="https://www.linkedin.com/in/duruimamoglu/">LinkedIn</a>
+                <a href="mailto:dimamoglu24@ku.edu.tr">Mail</a>
+              </div>
+            </div>
+          </article>
+          <article class="member">
+            <img src="assets/WhatsApp Image 2026-03-09 at 22.12.49.jpeg" alt="Team photo for Sami Gülgöz" loading="lazy" decoding="async" />
+            <div class="member-body">
+              <p class="member-name">Sami Gülgöz</p>
+              <div class="member-links">
+                <a href="https://www.linkedin.com/in/sami-g%C3%BClg%C3%B6z-a2b2ab31/">LinkedIn</a>
+                <a href="mailto:sgulgoz@ku.edu.tr">Mail</a>
+              </div>
+            </div>
+          </article>
         </div>
-      </section>
-
-      <section id="references">
-        <h2>References (selected)</h2>
-        <p class="small">Include 8–20 core references. Link when appropriate.</p>
-        <ol class="small">
-          <li>Author. (Year). <em>Title</em>. Venue. <a href="https://example.com" target="_blank" rel="noreferrer">Link</a></li>
-          <li>Devlin, J., Chang, M.-W., Lee, K., & Toutanova, K. (2019). <em>BERT</em>. NAACL.</li>
-          <li>Brown, T. B., et al. (2020). <em>Language Models are Few-Shot Learners</em>. NeurIPS.</li>
-        </ol>
-      </section>
-
-      <section id="cite">
-        <h2>How to cite</h2>
-        <p class="small">Add a plain-text citation and BibTeX. Consider also hosting a full <code>refs.bib</code> file.</p>
-        <div class="mono">@misc{kuram_aisymp_2026,
-  title  = {YOUR PROJECT TITLE},
-  author = {Author 1 and Author 2 and Author 3},
-  year   = {2026},
-  note   = {Koç University AI Symposium},
-  url    = {https://kuram-lab.github.io/ku-ai-symposium/}
-}</div>
       </section>
 
       <section id="contact">
         <h2>Contact</h2>
-        <p class="small">
-          Email: <a href="mailto:kuram@ku.edu.tr">kuram@ku.edu.tr</a><br/>
-          GitHub: <a href="https://github.com/kuram-lab" target="_blank" rel="noreferrer">kuram-lab</a>
-        </p>
+        <p>KURAM Lab · Koç University<br />
+        <a href="https://kuram.ku.edu.tr">https://kuram.ku.edu.tr</a><br />
+        Email: <a href="mailto:kuram@ku.edu.tr">kuram@ku.edu.tr</a></p>
       </section>
     </main>
 
     <footer>
-      Last updated: 2026-02-22 · Hosted on GitHub Pages
+      Koç University AI Symposium · March 9–10, 2026
     </footer>
   </div>
 </body>
