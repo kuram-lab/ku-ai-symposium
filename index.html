@@ -22,6 +22,7 @@
     }
 
     * { box-sizing: border-box; }
+    img { max-width: 100%; height: auto; }
     html, body { margin: 0; }
     body {
       font-family: "Avenir Next", "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif;
@@ -31,6 +32,7 @@
         linear-gradient(180deg, #fdfafb 0%, #fbf9f9 100%);
       line-height: 1.6;
       -webkit-text-size-adjust: 100%;
+      overflow-x: hidden;
     }
 
     .wrap {
@@ -54,6 +56,10 @@
       align-items: start;
     }
 
+    .hero > * {
+      min-width: 0;
+    }
+
     .kicker {
       margin: 0 0 8px;
       font-size: 13px;
@@ -72,12 +78,14 @@
       margin: 0;
       color: var(--muted);
       font-size: 15px;
+      overflow-wrap: anywhere;
     }
 
     .logo-stack {
       display: grid;
       gap: 8px;
       justify-items: end;
+      max-width: 100%;
     }
 
     .logo-kuram { width: 128px; height: auto; }
@@ -121,6 +129,7 @@
       border: 1px solid var(--border);
       border-radius: var(--radius);
       padding: 18px;
+      min-width: 0;
     }
 
     h2 {
@@ -131,6 +140,7 @@
 
     p {
       margin: 0 0 10px;
+      overflow-wrap: anywhere;
     }
 
     p:last-child {
@@ -148,11 +158,14 @@
       width: 100%;
       border-collapse: collapse;
       font-size: 14px;
-      min-width: 760px;
+      min-width: 680px;
     }
 
     .results-wrap {
       margin-top: 12px;
+      width: 100%;
+      max-width: 100%;
+      display: block;
       overflow-x: auto;
       -webkit-overflow-scrolling: touch;
       border: 1px solid var(--border);
@@ -192,6 +205,7 @@
       border-radius: 12px;
       overflow: hidden;
       background: #fff;
+      min-width: 0;
     }
 
     .member img {
@@ -210,6 +224,7 @@
       margin: 0;
       font-size: 14px;
       font-weight: 700;
+      overflow-wrap: anywhere;
     }
 
     .member-role {
@@ -243,6 +258,10 @@
       font-size: 13px;
     }
 
+    @media (max-width: 900px) {
+      .team-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+
     @media (max-width: 760px) {
       .hero { grid-template-columns: 1fr; }
       .wrap { padding: 18px 14px 42px; }
@@ -255,14 +274,15 @@
       }
       .logo-kuram { width: 116px; }
       .logo-koc { width: 138px; }
-      .results-table { font-size: 13px; }
-      .team-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .results-table { font-size: 13px; min-width: 620px; }
     }
 
     @media (max-width: 560px) {
-      h1 { font-size: 30px; }
+      h1 { font-size: 26px; }
       .authors { font-size: 14px; }
       .logo-stack { grid-template-columns: 1fr; row-gap: 10px; }
+      .logo-kuram { width: 104px; }
+      .logo-koc { width: 126px; }
       .actions { width: 100%; }
       .btn { width: 100%; }
       .team-grid { grid-template-columns: 1fr; }
