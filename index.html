@@ -154,6 +154,21 @@
 
     li { margin: 7px 0; }
 
+    .references-list {
+      margin: 0;
+      padding-left: 20px;
+    }
+
+    .references-list li {
+      margin: 0 0 12px;
+      overflow-wrap: anywhere;
+    }
+
+    .references-list a {
+      color: var(--accent);
+      word-break: break-word;
+    }
+
     .results-table {
       width: 100%;
       border-collapse: collapse;
@@ -398,6 +413,22 @@
         <h2>Future Work</h2>
         <p>Systematically evaluate and compare the impact of few-shot prompting and prompt length. Determine the optimal balance between context richness and classification robustness. Investigate how cross-linguistic differences affect accuracy. Further automate the labeling process.</p>
         
+      </section>
+
+      <section id="references">
+        <h2>References</h2>
+        <ol class="references-list">
+          <li>Conway, M. A., &amp; Pleydell-Pearce, C. W. (2000). The construction of autobiographical memories in the self-memory system. <em>Psychological Review, 107</em>(2), 261-288. <a href="https://doi.org/10.1037/0033-295X.107.2.261">https://doi.org/10.1037/0033-295X.107.2.261</a></li>
+          <li>Devlin, J., Chang, M.-W., Lee, K., &amp; Toutanova, K. (2019). BERT: Pre-training of deep bidirectional transformers for language understanding. <em>Proceedings of the 2019 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT)</em>, 4171-4186. <a href="https://doi.org/10.18653/v1/N19-1423">https://doi.org/10.18653/v1/N19-1423</a></li>
+          <li>Sanh, V., Debut, L., Chaumond, J., &amp; Wolf, T. (2019). DistilBERT, a distilled version of BERT: Smaller, faster, cheaper and lighter. <em>arXiv preprint arXiv:1910.01108</em>. <a href="https://arxiv.org/abs/1910.01108">https://arxiv.org/abs/1910.01108</a></li>
+          <li>Lan, Z., Chen, M., Goodman, S., Gimpel, K., Sharma, P., &amp; Soricut, R. (2020). ALBERT: A lite BERT for self-supervised learning of language representations. <em>Proceedings of the 8th International Conference on Learning Representations (ICLR)</em>. <a href="https://openreview.net/forum?id=H1eA7AEtvS">https://openreview.net/forum?id=H1eA7AEtvS</a></li>
+          <li>Brown, T. B., Mann, B., Ryder, N., Subbiah, M., Kaplan, J., Dhariwal, P., Neelakantan, A., Shyam, P., Sastry, G., Askell, A., Agarwal, S., Herbert-Voss, A., Krueger, G., Henighan, T., Child, R., Ramesh, A., Ziegler, D. M., Wu, J., Winter, C., ... Amodei, D. (2020). Language models are few-shot learners. <em>Advances in Neural Information Processing Systems, 33</em>, 1877-1901. <a href="https://arxiv.org/abs/2005.14165">https://arxiv.org/abs/2005.14165</a></li>
+          <li>Flynn, Michael E. and Flynn, Michael E. (2025). Scaling Open-ended Survey Responses Using LLM-Paired Comparisons. Available at SSRN: <a href="https://ssrn.com/abstract=5112677">https://ssrn.com/abstract=5112677</a> or <a href="http://dx.doi.org/10.2139/ssrn.5112677">http://dx.doi.org/10.2139/ssrn.5112677</a></li>
+          <li>Williams, J. M. G., &amp; Broadbent, K. (1986). Autobiographical memory in suicide attempters. <em>Journal of Abnormal Psychology, 95</em>, 144-149. <a href="http://dx.doi.org/10.1037/0021-843X.95.2.144">http://dx.doi.org/10.1037/0021-843X.95.2.144</a></li>
+          <li>Chen, T., &amp; Ai, J. (2025). Hierarchical Prompt Engineering for Remote Sensing Scene Understanding with Large Vision-Language Models. <em>Remote Sensing, 17</em>(22), 3727. <a href="https://doi.org/10.3390/rs17223727">https://doi.org/10.3390/rs17223727</a></li>
+          <li>Du, Y., Tian, M., Ronanki, S., Rongali, S., Bodapati, S., Galstyan, A., ... &amp; Peng, H. (2025). Context length alone hurts LLM performance despite perfect retrieval. <em>Findings of the Association for Computational Linguistics: EMNLP 2024</em>. <a href="https://doi.org/10.18653/v1/2024.findings-emnlp.741">https://doi.org/10.18653/v1/2024.findings-emnlp.741</a></li>
+          <li>Goldman, O., Jacovi, A., Slobodkin, A., Maimon, A., Dagan, I., &amp; Tsarfaty, R. (2024). Is It Really Long Context if All You Need Is Retrieval? Towards Genuinely Difficult Long Context NLP. In <em>Proceedings of the 2024 Conference on Empirical Methods in Natural Language Processing (EMNLP)</em>, pages 16576-16586, Miami, Florida, USA. Association for Computational Linguistics. <a href="https://aclanthology.org/2024.emnlp-main.924/">https://aclanthology.org/2024.emnlp-main.924/</a></li>
+        </ol>
       </section>
 
       <section id="team">
